@@ -25,3 +25,12 @@
 ![Item Response Theory](https://img.shields.io/badge/Item_Response_Theory-7A5C99?style=flat-square)
 
 ---
+
+## <img src="https://api.iconify.design/ph/books-duotone.svg?color=%23A78BFA" width="24" alt="Books icon"> Selected Publications
+
+- **Paper title.** *Journal Name*, 2024.
+  [DOI](https://doi.org/10.xxxx/xxxxx) · [PDF](https://github.com/USERNAME/REPO-NAME/blob/main/paper/paper.pdf) · [Code and data](https://github.com/USERNAME/REPO-NAME)
+- **Paper title.** *Journal Name*, 2024.
+  [DOI](https://doi.org/10.xxxx/xxxxx) · [PDF](https://github.com/USERNAME/REPO-NAME/blob/main/paper/paper.pdf) · [Code and data](https://github.com/USERNAME/REPO-NAME)
+- **Paper title.** *Journal Name*, 2024.
+  [DOI](https://doi.org/10.xxxx/xxxxx) · [PDF](https://github.com/USERNAME/REPO-NAME/blob/main/paper/paper.pdf) · [Code and data](https://github.com/USERNAME/REPO-NAME)
