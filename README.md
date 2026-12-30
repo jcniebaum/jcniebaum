@@ -1,3 +1,3 @@
-Hi, I'm Jesse Niebaum. I work in the Cognition in Context Lab at the Center for Mind and Brain at the University of California, Davis.
+# Jesse Niebaum, PhD
 
-You can reach me at jcniebaum@ucdavis.edu
+**Researcher in Developmental Cognitive Neuroscience | Interested in executive function, brain development, cognition, statistics, and educational interventions**
