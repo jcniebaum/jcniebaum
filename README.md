@@ -36,6 +36,6 @@
 ## <img src="https://api.iconify.design/ph/books-duotone.svg?color=%23A78BFA" width="24" alt="Books icon"> Selected Publications
 
 - **Adaptive Habits: Understanding Executive Function and its Development.** *Trends in Cognitive Sciences*, 2025.
-  [DOI](https://doi.org/10.1016/j.tics.2025.10.016) · [PDF](https://github.com/jcniebaum/theory_and_commentary/papers/2025_Adaptive_Habits.pdf)
+  [DOI](https://doi.org/10.1016/j.tics.2025.10.016) · [PDF](https://github.com/jcniebaum/theory_and_commentary/blob/main/papers/2025_Adaptive_Habits.pdf)
 
-- **Overemphasizing individual differences and overlooking systemic factors reinforces educational inequality.** *npj Science of Learning*, 2023. [DOI](https://doi.org/10.1038/s41539-023-00164-z) · [PDF](https://github.com/jcniebaum/theory_and_commentary/papers/2023_Individual_Differences_Educational_Inequality.pdf)
+- **Overemphasizing individual differences and overlooking systemic factors reinforces educational inequality.** *npj Science of Learning*, 2023. [DOI](https://doi.org/10.1038/s41539-023-00164-z) · [PDF](https://github.com/jcniebaum/theory_and_commentary/blob/main/papers/2023_Individual_Differences_Educational_Inequality.pdf)
