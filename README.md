@@ -2,8 +2,6 @@
 
 **I am a Project Scientist in the Cognition in Context Lab at the University of California-Davis' Center for Mind and Brain. My work focuses on the development of executive function and children's brains, with an eye towards interventions to support children's educational attainment and well-being.**
 
-*Ph.D. Developmental Psychology | M.A. Cognitive Psychology | B.A. Literature*
-
 [CV](link) · [Google Scholar](https://scholar.google.com/citations?user=Q7v7WJUAAAAJ&hl=en&oi=ao) · [LinkedIn](https://www.linkedin.com/in/jesse-niebaum-86142224/) · [Email](mailto:jcniebaum@ucdavis.edu)
 
 ---
@@ -39,3 +37,5 @@
 
 - **Adaptive Habits: Understanding Executive Function and its Development.** *Trends in Cognitive Sciences*, 2025.
   [DOI](https://doi.org/10.1016/j.tics.2025.10.016) · [PDF](https://github.com/jcniebaum/theory_and_commentary/papers/2025_Adaptive_Habits.pdf)
+
+- **Overemphasizing individual differences and overlooking systemic factors reinforces educational inequality.** *npj Science of Learning*, 2023. [DOI](https://doi.org/10.1038/s41539-023-00164-z) · [PDF](https://github.com/jcniebaum/theory_and_commentary/papers/2023_Individual_Differences_Educational_Inequality.pdf)
