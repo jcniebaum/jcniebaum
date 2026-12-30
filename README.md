@@ -1,10 +1,19 @@
 # Jesse Niebaum, PhD
 
-**I am a Project Scientist in the Cognition in Context Lab, housed in the Center for Mind and Brain at the University of California-Davis. My research work focuses on the development of executive function and children's brains, with an eye towards interventions to support children's academic achievement.**
+**I am a Project Scientist in the Cognition in Context Lab at the University of California-Davis' Center for Mind and Brain. My work focuses on the development of executive function and children's brains, with an eye towards interventions to support children's academic achievement.**
 
 *Ph.D. Developmental Psychology | M.A. Cognitive Psychology | B.A. Literature*
 
 [CV](link) · [Google Scholar](https://scholar.google.com/citations?user=Q7v7WJUAAAAJ&hl=en&oi=ao) · [LinkedIn](https://www.linkedin.com/in/jesse-niebaum-86142224/) · [Email](mailto:jcniebaum@ucdavis.edu)
+
+---
+## <img src="https://api.iconify.design/ph/graduation-cap-duotone.svg?color=%23A78BFA" width="24" alt="Graduation cap icon"> Education
+
+- **Ph.D. Developmental Psychology** — *University of California, Davis, 2021*  
+
+- **M.A. Cognitive Psychology** — *University of Colorado, Boulder, 2019*  
+
+- **B.A. English Literature** — *University of Kansas, 2009*
 
 ---
 
@@ -28,9 +37,5 @@
 
 ## <img src="https://api.iconify.design/ph/books-duotone.svg?color=%23A78BFA" width="24" alt="Books icon"> Selected Publications
 
-- **Paper title.** *Journal Name*, 2024.
-  [DOI](https://doi.org/10.xxxx/xxxxx) · [PDF](https://github.com/USERNAME/REPO-NAME/blob/main/paper/paper.pdf) · [Code and data](https://github.com/USERNAME/REPO-NAME)
-- **Paper title.** *Journal Name*, 2024.
-  [DOI](https://doi.org/10.xxxx/xxxxx) · [PDF](https://github.com/USERNAME/REPO-NAME/blob/main/paper/paper.pdf) · [Code and data](https://github.com/USERNAME/REPO-NAME)
-- **Paper title.** *Journal Name*, 2024.
-  [DOI](https://doi.org/10.xxxx/xxxxx) · [PDF](https://github.com/USERNAME/REPO-NAME/blob/main/paper/paper.pdf) · [Code and data](https://github.com/USERNAME/REPO-NAME)
+- **Adaptive Habits: Understanding Executive Function and its Development.** *Trends in Cognitive Sciences*, 2025.
+  [DOI](https://doi.org/10.1016/j.tics.2025.10.016) · [PDF](https://github.com/jcniebaum/theory_and_commentary/papers/2025_Adaptive_Habits.pdf)
