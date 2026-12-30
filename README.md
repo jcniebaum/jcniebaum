@@ -1,6 +1,6 @@
 # Jesse Niebaum, PhD
 
-**I am a Project Scientist in the Cognition in Context Lab at the University of California-Davis' Center for Mind and Brain. My work focuses on the development of executive function and children's brains, with an eye towards interventions to support children's academic achievement.**
+**I am a Project Scientist in the Cognition in Context Lab at the University of California-Davis' Center for Mind and Brain. My work focuses on the development of executive function and children's brains, with an eye towards interventions to support children's educational attainment and well-being.**
 
 *Ph.D. Developmental Psychology | M.A. Cognitive Psychology | B.A. Literature*
 
